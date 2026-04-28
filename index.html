@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <section class="hero">
+            <p class="eyebrow">Arcade challenge</p>
+            <h1>Tic Tac Toe</h1>
+            <p class="subtitle">Play head-to-head with a friend or test your timing against the computer.</p>
+        </section>
+
+        <section class="control-panel" aria-label="Game controls">
+            <div class="mode" role="tablist" aria-label="Choose game mode">
+                <button id="pvp" class="mode-button active" type="button">2 Player</button>
+                <button id="ai" class="mode-button" type="button">Vs Computer</button>
+            </div>
+
+            <div class="scoreboard" aria-label="Scoreboard">
+                <div class="score-card x-card">
+                    <span class="score-label">X wins</span>
+                    <strong id="score-x">0</strong>
+                </div>
+                <div class="score-card draw-card">
+                    <span class="score-label">Draws</span>
+                    <strong id="score-draw">0</strong>
+                </div>
+                <div class="score-card o-card">
+                    <span class="score-label">O wins</span>
+                    <strong id="score-o">0</strong>
+                </div>
+            </div>
+        </section>
+
+        <section class="game-shell">
+            <h2 id="status" aria-live="polite">Player X's Turn</h2>
+
+            <div class="board" id="board" aria-label="Tic tac toe board">
+                <button class="cell" data-index="0" aria-label="Cell 1" type="button"></button>
+                <button class="cell" data-index="1" aria-label="Cell 2" type="button"></button>
+                <button class="cell" data-index="2" aria-label="Cell 3" type="button"></button>
+                <button class="cell" data-index="3" aria-label="Cell 4" type="button"></button>
+                <button class="cell" data-index="4" aria-label="Cell 5" type="button"></button>
+                <button class="cell" data-index="5" aria-label="Cell 6" type="button"></button>
+                <button class="cell" data-index="6" aria-label="Cell 7" type="button"></button>
+                <button class="cell" data-index="7" aria-label="Cell 8" type="button"></button>
+                <button class="cell" data-index="8" aria-label="Cell 9" type="button"></button>
+            </div>
+
+            <button id="restart" class="restart-button" type="button">Restart Round</button>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
